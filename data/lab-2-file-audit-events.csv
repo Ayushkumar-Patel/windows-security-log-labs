@@ -1,0 +1,13 @@
+time,event_id,result,user,process,access_mask,handle,object
+2026-12-30 15:15:01,4663,Audit Success,ayush,powershell.exe,0x6,0xe34,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:16:09,4663,Audit Success,labuser1,cmd.exe,0x6,0x70,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:17:13,4659,Audit Success,labuser2,,0x10000,0x0,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:22:53,4663,Audit Success,ayush,powershell.exe,0x6,0x1348,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:23:35,4663,Audit Success,labuser1,cmd.exe,0x6,0x70,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:24:22,4659,Audit Success,labuser2,,0x10000,0x0,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:25:13,4663,Audit Success,ayush,explorer.exe,0x10000,0x5b8c,C:\LabData\SharedRecords
+2026-12-30 15:25:13,4660,Audit Success,ayush,explorer.exe,,0x5b8c,C:\LabData\SharedRecords
+2026-12-30 15:25:13,4663,Audit Success,ayush,explorer.exe,0x10000,0x5b8c,C:\LabData
+2026-12-30 15:25:13,4663,Audit Success,ayush,explorer.exe,0x10000,0x5b8c,C:\LabData
+2026-12-30 15:27:39,4663,Audit Success,labuser1,cmd.exe,0x6,0x70,C:\LabData\SharedRecords\records.txt
+2026-12-30 15:28:35,4659,Audit Success,labuser2,,0x10000,0x0,C:\LabData\SharedRecords\records.txt

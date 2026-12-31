@@ -1,0 +1,7 @@
+first_seen,last_seen,agent,finding,level,count,source_ip
+2026-12-30 16:20:18,2026-12-30 16:20:18,windows-victim,Audit or logging policy changed - ayush,high,1,
+2026-12-30 16:28:19,2026-12-30 16:28:19,ubuntu-victim,Failed authentication attempt - wronguser,low,3,192.168.152.133
+2026-12-30 16:28:49,2026-12-30 16:28:49,ubuntu-victim,Failed authentication attempt - ubuntu,low,3,192.168.152.133
+2026-12-30 16:28:59,2026-12-30 16:28:59,ubuntu-victim,Successful user authentication - ubuntu,informational,1,192.168.152.133
+2026-12-30 16:29:40,2026-12-30 16:30:00,windows-victim,Logon failed - nosuchuser,low,10,192.168.152.133
+2026-12-30 16:48:28,2026-12-30 16:48:28,windows-victim,File modified - c:\labdata\peers\attendance.txt,medium,1,

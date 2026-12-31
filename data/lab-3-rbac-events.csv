@@ -1,0 +1,11 @@
+time,event_id,result,user,process,access_mask,handle,object
+2026-12-30 16:06:15,4663,Audit Success,ayush,powershell_ise.exe,0x6,0xe88,C:\LabData\Peers\attendance.txt
+2026-12-30 16:07:08,4663,Audit Success,ayush,powershell.exe,0x2,0x1544,C:\LabData\Hierarchy\report.txt
+2026-12-30 16:07:08,4663,Audit Success,ayush,powershell.exe,0x6,0x1544,C:\LabData\Hierarchy\report.txt
+2026-12-30 16:07:12,4663,Audit Success,ayush,powershell.exe,0x2,0x17a8,C:\LabData\Peers\attendance.txt
+2026-12-30 16:07:12,4663,Audit Success,ayush,powershell.exe,0x6,0x17a8,C:\LabData\Peers\attendance.txt
+2026-12-30 16:14:12,4663,Audit Success,mgr1,cmd.exe,0x6,0x70,C:\LabData\Hierarchy\report.txt
+2026-12-30 16:15:05,4663,Audit Success,peer1,cmd.exe,0x6,0x164,C:\LabData\Peers\attendance.txt
+2026-12-30 16:15:54,4663,Audit Success,peer2,cmd.exe,0x6,0x74,C:\LabData\Peers\attendance.txt
+2026-12-30 16:21:37,4656,Audit Failure,exec1,cmd.exe,0x12019f,0x0,C:\LabData\Hierarchy\report.txt
+2026-12-30 16:21:37,4656,Audit Failure,exec1,cmd.exe,0x120196,0x0,C:\LabData\Hierarchy\report.txt

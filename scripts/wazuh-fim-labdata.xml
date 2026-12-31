@@ -1,0 +1,2 @@
+<!-- Lab 4: add this line inside the <syscheck> section of ossec.conf on the Windows agent, then restart the WazuhSvc service. -->
+<directories check_all="yes" whodata="yes" report_changes="yes">C:\LabData</directories>

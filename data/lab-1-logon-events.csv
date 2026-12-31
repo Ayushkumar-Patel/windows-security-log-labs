@@ -1,0 +1,8 @@
+time,event_id,result,account,logon_type,source_ip,sub_status
+2026-12-30 14:50:50,4625,failure,labuser1,2,::1,0xc000006a
+2026-12-30 14:50:56,4625,failure,labuser1,2,::1,0xc000006a
+2026-12-30 14:51:01,4625,failure,labuser1,2,::1,0xc000006a
+2026-12-30 14:51:07,4624,success,labuser1,2,::1,
+2026-12-30 14:54:39,4625,failure,labuser1,3,192.168.152.133,0xc000006a
+2026-12-30 14:54:59,4625,failure,nosuchuser,3,192.168.152.133,0xc0000064
+2026-12-30 14:55:30,4624,success,labuser1,3,192.168.152.133,

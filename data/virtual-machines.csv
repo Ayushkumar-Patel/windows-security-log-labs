@@ -1,0 +1,6 @@
+vm,role,os,ip
+Wazuh,"SIEM server, indexer and dashboard (agent 001)",Amazon Linux 2023,192.168.152.141
+Ubuntu,Victim endpoint (agent 002),Ubuntu 24.04.1 LTS,192.168.152.139
+Windows,Victim endpoint (agent 003),Windows 11 Home,192.168.152.140
+Kali,Attacker,Kali Linux,192.168.152.133
+Parrot,Attacker (not used),Parrot OS,192.168.152.144
